@@ -19,7 +19,7 @@ Connect an MCP client to the [remote Streamable HTTP server](https://api.vectali
 | Go | `github.com/vectali/vectali-go` | [vectali-go](https://github.com/vectali/vectali-go) |
 | Java | `com.vectali:vectali-java` | [vectali-java](https://github.com/vectali/vectali-java) |
 | C# / .NET | `Vectali.Client` | [vectali-dotnet](https://github.com/vectali/vectali-dotnet) |
-| PHP | `vectali/sdk` | [vectali-php](https://github.com/vectali/vectali-php) |
+| PHP | `vectali/vectali` | [vectali-php](https://github.com/vectali/vectali-php) |
 | Ruby | `vectali` | [vectali-ruby](https://github.com/vectali/vectali-ruby) |
 | CLI | `@vectali/cli` | [vectali-cli](https://github.com/vectali/vectali-cli) |
 | MCP | `@vectali/mcp` | [vectali-mcp](https://github.com/vectali/vectali-mcp) |
