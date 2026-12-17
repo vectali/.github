@@ -8,7 +8,15 @@
 
 # Vectali
 
-Convert PNG, JPG, GIF, BMP, and WebP artwork to SVG, PDF, EPS, or DXF with the [browser converter](https://app.vectali.com/) or the [hosted API](https://vectali.com/docs/). Every account includes **3 free hosted trial conversions**, shared between the API and MCP.
+Convert PNG, JPG, GIF, BMP, and WebP artwork to SVG, PDF, EPS, or DXF with the [browser converter](https://app.vectali.com/) or the [hosted API](https://vectali.com/docs/).
+
+## API pricing
+
+Every verified account includes **3 free lifetime hosted trial conversions**. No credit card required.
+
+[Monthly API plans](https://vectali.com/pricing/#api) range from **$19/month for 500 conversions** to **$1,199/month for 100,000 conversions** (USD). At full monthly usage, that’s about **$0.012 to $0.038 per image**. The REST API, all 7 SDKs, the CLI, and both remote and local MCP share one allowance.
+
+## SDKs and tools
 
 Connect an MCP client to the [remote Streamable HTTP server](https://api.vectali.com/mcp) with OAuth, run `@vectali/mcp` locally over stdio, or convert from a terminal with `@vectali/cli`.
 
